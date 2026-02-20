@@ -54,6 +54,13 @@ def get_download_info(version: str) -> Dict[str, Dict[str, str]]:
             "os": "windows",
             "lib_name": "skia.lib",
             "triple": ["x86_64-unknown-windows-msvc"]
+        },
+        "windows-arm64": {
+            "repo": shaftui_repo,
+            "arch": "arm64",
+            "os": "windows",
+            "lib_name": "skia.lib",
+            "triple": ["arm64-unknown-windows-msvc"]
         }
     }
     
